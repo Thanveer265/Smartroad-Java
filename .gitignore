@@ -1,0 +1,66 @@
+# ===========================
+# SmartRoad Project .gitignore
+# ===========================
+
+# === Java / Spring Boot Backend ===
+smartroad-backend/target/
+smartroad-backend/*.jar
+smartroad-backend/*.war
+smartroad-backend/.mvn/
+smartroad-backend/mvnw
+smartroad-backend/mvnw.cmd
+
+# === Node.js / React Frontend ===
+smartroad-frontend/node_modules/
+smartroad-frontend/dist/
+smartroad-frontend/.env
+smartroad-frontend/.env.local
+
+# === Python AI Scripts ===
+ai/__pycache__/
+ai/*.pyc
+ai/dataset/
+production/api/__pycache__/
+
+# === Model Files (too large for GitHub) ===
+# The trained ONNX model (~12MB) and PyTorch checkpoints (~24MB each)
+smartroad_models/best.pt
+smartroad_models/last.pt
+# Keep best.onnx via Git LFS or download separately
+smartroad_models/best.onnx
+production/model/best.onnx
+
+# === Apache Maven Installation (bundled locally) ===
+apache-maven-3.9.6/
+
+# === IDE & Editor Files ===
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# === OS Files ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Uploads & Runtime Data ===
+uploads/
+smartroad-backend/uploads/
+*.log
+
+# === Build Artifacts ===
+*.class
+production/java_client/AIClient.class
+
+# === Gemini Agent Files ===
+.agents/
+.tools/
+skills-lock.json
+
+# === Misc ===
+sample_classical_output.jpg
